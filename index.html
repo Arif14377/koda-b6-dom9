@@ -25,7 +25,7 @@
                 </p>
                 <p>*Menunjukkan pertanyaan yang wajib diisi</p>
             </div>
-            <form type="submit">
+            <form type="submit" id="form-survey-rokok">
                 <div>
                     <label for="name">Siapa nama Anda?</label>
                     <input type="text" id="name" name="name" placeholder="Jawaban Anda">
@@ -37,22 +37,22 @@
                 <div>
                     <legend>Apa jenis kelamin Anda?</legend>
                     <div class="men">
-                        <input type="radio" name="gender" id="men" value="men">
+                        <input type="radio" name="gender" id="men" value="Laki-laki">
                         <label for="men">Laki-laki</label>
                     </div>
                     <div class="women">
-                        <input type="radio" name="gender" id="women" value="women">
+                        <input type="radio" name="gender" id="women" value="Perempuan">
                         <label for="women">Perempuan</label>                        
                     </div>
                 </div>
                 <div>
                     <legend>Apakah Anda perokok?</legend>
                     <div class="yesRokok">
-                        <input type="radio" name="isRokok" id="yesRokok" value="yesRokok">
+                        <input type="radio" name="isRokok" id="yesRokok" value="Ya">
                         <label for="yesRokok">Ya</label>
                     </div>
                     <div class="noRokok">
-                        <input type="radio" name="isRokok" id="noRokok" value="noRokok">
+                        <input type="radio" name="isRokok" id="noRokok" value="Tidak">
                         <label for="noRokok">Tidak</label>                        
                     </div>
                 </div>
@@ -87,5 +87,7 @@
         </div>
     </body>
     </html>
+
+    <script src="/index.js"></script>
 </body>
 </html>
