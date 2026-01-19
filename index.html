@@ -12,9 +12,79 @@
         <title>Form Survey Rokok</title>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
     </head>
     <body>
-
+        <div class="main-container">
+            <div class="header">
+                <h1>Form Survey Rokok</h1>
+                <p>
+                    <a href="#">Login ke Google</a>
+                    untuk menyimpan progres.
+                    <a href="#">Pelajari lebih lanjut</a>
+                </p>
+                <p>*Menunjukkan pertanyaan yang wajib diisi</p>
+            </div>
+            <form type="submit">
+                <div>
+                    <label for="name">Siapa nama Anda?</label>
+                    <input type="text" id="name" name="name" placeholder="Jawaban Anda">
+                </div>
+                <div>
+                    <label for="age">Berapa umur Anda?</label>
+                    <input type="text" id="age" name="age" placeholder="Jawaban Anda">
+                </div>
+                <div>
+                    <legend>Apa jenis kelamin Anda?</legend>
+                    <div class="men">
+                        <input type="radio" name="gender" id="men" value="men">
+                        <label for="men">Laki-laki</label>
+                    </div>
+                    <div class="women">
+                        <input type="radio" name="gender" id="women" value="women">
+                        <label for="women">Perempuan</label>                        
+                    </div>
+                </div>
+                <div>
+                    <legend>Apakah Anda perokok?</legend>
+                    <div class="yesRokok">
+                        <input type="radio" name="isRokok" id="yesRokok" value="yesRokok">
+                        <label for="yesRokok">Ya</label>
+                    </div>
+                    <div class="noRokok">
+                        <input type="radio" name="isRokok" id="noRokok" value="noRokok">
+                        <label for="noRokok">Tidak</label>                        
+                    </div>
+                </div>
+                <div>
+                    <legend>Jika Anda perokok, rokok apa yang pernah Anda coba?</legend>
+                    <div>
+                        <input type="checkbox" name="whichRokok" id="gudang-garam" value="Gudang Garam">
+                        <label for="gudang-garam">Gudang Garam</label>
+                    </div>
+                    <div>
+                        <input type="checkbox" name="whichRokok" id="filter" value="Filter">
+                        <label for="filter">Filter</label>
+                    </div>
+                    <div>
+                        <input type="checkbox" name="whichRokok" id="lucky-strike" value="Lucky Strike">
+                        <label for="lucky-strike">Lucky Strike</label>
+                    </div>
+                    <div>
+                        <input type="checkbox" name="whichRokok" id="marlboro" value="marlboro">
+                        <label for="marlboro">marlboro</label>
+                    </div>
+                    <div>
+                        <input type="checkbox" name="whichRokok" id="esse" value="esse">
+                        <label for="esse">Esse</label>
+                    </div>
+                </div>
+                <div>
+                    <button type="submit">Kirim</button>
+                    <button type="reset">Kosongkan formulir</button>
+                </div>
+            </form>
+        </div>
     </body>
     </html>
 </body>
